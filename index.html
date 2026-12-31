@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KŌRI | Contemporary Japanese dining</title>
+  <meta name="description" content="KŌRI is a contemporary Japanese dining experience. Explore 30 dishes with prices in NPR.">
+  <meta name="theme-color" content="#1D130E">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;800&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="#home"><span lang="ja" aria-hidden="true">氷</span>KŌRI</a>
+    <button id="navToggle" aria-expanded="false" aria-controls="nav">Explore</button>
+    <nav id="nav" aria-label="Main">
+      <a href="#home">Home</a><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-copy">
+        <h1>Made with care.<br>Served with character.</h1>
+        <p>KŌRI is a contemporary Japanese dining experience, with the warmth of a modern izakaya.</p>
+        <a class="button" href="#menu">View the menu</a>
+      </div>
+      <figure class="hero-photo reveal"><img src="images/hero.jpg" alt="The KŌRI table"></figure>
+      <p class="upright" lang="ja" aria-hidden="true">心を込めて</p>
+    </section>
+
+    <section class="intro">
+      <p>A bowl to warm you. Small plates to pass around. Something from the grill, and always room for matcha.</p>
+    </section>
+
+    <section class="featured" aria-labelledby="favTitle">
+      <h2 id="favTitle">Where to begin</h2>
+      <div id="favourites" class="spread"></div>
+    </section>
+
+    <section id="menu">
+      <h2>Our menu</h2>
+      <p class="key">Green: vegetarian. Red: non vegetarian. Outline: please ask our team.</p>
+      <nav id="tabs" class="tabs" aria-label="Menu categories"></nav>
+      <div id="menuList"></div>
+    </section>
+
+    <section id="story" class="story">
+      <h2>Our story</h2>
+      <div>
+        <p class="lead">KŌRI begins with a simple idea: everyday food deserves real attention.</p>
+        <p>We borrow the ease of the izakaya, where plates arrive as they are ready and nobody hurries you, and pair it with the calm of a carefully set table.</p>
+      </div>
+    </section>
+
+    <section class="experience" aria-labelledby="expTitle">
+      <h2 id="expTitle">An evening, three ways</h2>
+      <ol>
+        <li><h3>Share first</h3><p>Gyoza, karaage and takoyaki in the middle of the table.</p></li>
+        <li><h3>Settle in</h3><p>A deep bowl of ramen or a warm rice don, just for you.</p></li>
+        <li><h3>Stay a little</h3><p>Matcha cheesecake, or a latte while the talk runs on.</p></li>
+      </ol>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Visit KŌRI</h2>
+      <dl id="contactList"></dl>
+    </section>
+  </main>
+  <footer>
+    <p><a href="#menu">Menu</a> <a href="#story">Our Story</a> <a href="#contact">Contact</a></p>
+    <p id="footerContact"></p>
+    <p class="giant">KŌRI</p>
+  </footer>
+  <script src="menu-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

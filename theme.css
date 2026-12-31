@@ -1,0 +1,36 @@
+/* KŌRI night theme. Loads after style.css. Remove its <link> to get the old look back. */
+:root { --walnut:#1D130E; --walnut-2:#2A1B13; --washi:#EDE3D1; --lantern:#E9A35B; --red:#B8392B; --line:#5A4030;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.12 .004' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .32 0 0 0 0 .18 0 0 0 .3 -.07'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  --fibre:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='p'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .15 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E"); }
+body { background:var(--walnut) var(--grain); color:var(--washi); }
+.top, .tabs { background:rgba(29,19,14,.96); border-color:var(--line); }
+.logo span { background:var(--red); color:var(--washi); }
+#navToggle { color:var(--washi); border-color:var(--lantern); }
+#nav { background:var(--walnut); color:var(--washi); }
+:focus-visible { outline-color:var(--lantern); }
+
+/* Warm lantern light falling across the opening */
+.hero { background:radial-gradient(60% 55% at 12% 18%, rgba(233,163,91,.28), transparent 70%); }
+.hero-photo { box-shadow:0 30px 80px rgba(0,0,0,.6); }
+.upright, h3 span { color:var(--lantern); }
+.button { background:var(--red); color:#fff; }
+.button:hover { background:#8F2A20; }
+
+/* Shoji screen lattice behind the introduction */
+.intro { background:repeating-linear-gradient(90deg, transparent 0 89px, rgba(237,227,209,.09) 89px 91px),
+  repeating-linear-gradient(transparent 0 139px, rgba(237,227,209,.09) 139px 141px), var(--walnut-2); border-block:10px solid #100A07; }
+.featured { background:radial-gradient(50% 40% at 80% 10%, rgba(233,163,91,.16), transparent 70%); }
+figure { background:var(--walnut-2); }
+.dish figure { box-shadow:0 18px 40px rgba(0,0,0,.45); }
+.price { color:var(--lantern); }
+.course .dish, .experience li { border-color:var(--line); }
+.tabs a.active { border-color:var(--lantern); color:var(--lantern); }
+.diet::before { border-color:var(--washi); }
+.veg::before { background:#7FA66B; border-color:#7FA66B; }
+.non::before { background:#D9573F; border-color:#D9573F; }
+
+/* Washi paper for the story, red lacquer for the visit details */
+.story { background:var(--washi) var(--fibre); color:#2A1B13; }
+.contact { background:linear-gradient(150deg,#8F2A20,#5E1A14); color:#FBF3E4; }
+footer { background:#100A07; color:var(--washi); }
+.giant { color:var(--walnut-2); text-shadow:0 -1px 0 var(--line); }
